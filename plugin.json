@@ -1,0 +1,18 @@
+{
+  "name": "seo",
+  "displayName": "SEO Suite",
+  "version": "2.7.1",
+  "description": "Comprehensive SEO, Technical Audit, Schema.org, and AI Search (GEO/Agentic) plugin for Antigravity, adapted from AgriciDaniel/claude-seo. Bundles 27 specialized SEO skills, 17 parallel audit subagents, hardened Python audit scripts, Schema.org templates, and automatic JSON-LD validation.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a full technical, on-page, Schema.org, and AI search (GEO) SEO audit on my site",
+    "Audit and generate valid Schema.org JSON-LD structured data for my pages",
+    "Check crawlability, robots.txt, XML sitemaps, security headers, and Core Web Vitals"
+  ],
+  "author": {
+    "name": "ksdev28",
+    "url": "https://github.com/ksdev28"
+  },
+  "homepage": "https://github.com/ksdev28/antigravity-seo",
+  "repository": "https://github.com/ksdev28/antigravity-seo"
+}
