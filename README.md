@@ -40,7 +40,13 @@
 
 ### Installation
 
-#### Option A: Global Install (available in all workspaces)
+#### Option A: Antigravity CLI (1 command)
+
+```bash
+agy plugin install https://github.com/ksdev28/antigravity-seo
+```
+
+#### Option B: Global Manual Install (available in all workspaces)
 
 **Windows (PowerShell):**
 ```powershell
@@ -52,7 +58,7 @@ git clone https://github.com/ksdev28/antigravity-seo.git "$env:USERPROFILE\.gemi
 git clone https://github.com/ksdev28/antigravity-seo.git "$HOME/.gemini/config/plugins/seo"
 ```
 
-#### Option B: Workspace / Project Install (shared with your team via VCS)
+#### Option C: Workspace / Project Install (shared with your team via VCS)
 
 Run from the root of your project repository:
 
@@ -185,7 +191,13 @@ The plugin works **100% free out of the box without any API keys**. When you wan
 
 ### Instalação
 
-#### Opção A: Instalação Global (disponível em todos os projetos)
+#### Opção A: Antigravity CLI (1 comando)
+
+```bash
+agy plugin install https://github.com/ksdev28/antigravity-seo
+```
+
+#### Opção B: Instalação Manual Global (disponível em todos os projetos)
 
 **Windows (PowerShell):**
 ```powershell
@@ -197,7 +209,7 @@ git clone https://github.com/ksdev28/antigravity-seo.git "$env:USERPROFILE\.gemi
 git clone https://github.com/ksdev28/antigravity-seo.git "$HOME/.gemini/config/plugins/seo"
 ```
 
-#### Opção B: Instalação por Projeto / Workspace (versionada no repositório)
+#### Opção C: Instalação por Projeto / Workspace (versionada no repositório)
 
 Execute na raiz do seu projeto:
 

@@ -387,22 +387,18 @@ Generate `GEO-ANALYSIS.md` with:
 4. Implement comprehensive entity linking (sameAs across platforms)
 5. Develop unique tools or calculators
 
-## DataForSEO Integration (Optional)
-
-If DataForSEO MCP tools are available, use `ai_optimization_chat_gpt_scraper` to check what ChatGPT web search returns for target queries (real GEO visibility check) and `ai_opt_llm_ment_search` with `ai_opt_llm_ment_top_domains` for LLM mention tracking across AI platforms.
-
 ## Error Handling
 
 | Scenario | Action |
 |----------|--------|
-| URL unreachable (DNS failure, connection refused) | Report the error clearly. Do not guess site content. Suggest the user verify the URL and try again. |
-| AI crawlers blocked by robots.txt | Report exactly which crawlers are blocked and which are allowed. Provide specific robots.txt directives to add for enabling AI search visibility. |
-| No llms.txt found | Note the absence (optional file; Google Search ignores it) and provide a ready-to-use llms.txt template for non-Google AI crawlers. |
-| No structured data detected | Report the gap and provide specific schema recommendations (Article, Organization, Person) for improving AI discoverability. |
+| URL unreachable | Report error clearly; do not guess site content. |
+| AI crawlers blocked in `robots.txt` | List blocked vs allowed bots and provide exact `robots.txt` rules. |
+| Missing `llms.txt` | Note absence (optional; ignored by Google Search) and provide a template. |
+| Missing structured data | Flag gap and recommend `Article`, `Organization`, or `Person` JSON-LD. |
 
 ## FLOW Framework Integration
 
-For prompt-guided AI content optimization, use `/seo flow optimize <url>`, FLOW's 21 optimize-stage prompts complement GEO's citability and structure analysis with evidence-led AI prompts.
+Use `seo-flow` (`optimize` stage) for 21 evidence-led AI citability prompts.
 
 ## Security
 
